@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Barangay 180 | Online Barangay Services</title>
+<style>
+:root{--navy:#193d5d;--blue:#2f6690;--muted:#718398;--line:#e2eaf1;--soft:#a9c8dd}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Inter,"Segoe UI",Arial,sans-serif;color:#1b3955}
+body{min-height:100vh}
+a{color:inherit;text-decoration:none}
+.landing{min-height:100vh;display:grid;grid-template-columns:minmax(0,1.74fr) minmax(470px,1fr);background:#fff}
+.left{background:var(--navy);color:#fff;padding:clamp(36px,5.5vw,84px);display:flex;flex-direction:column;justify-content:space-between;min-height:100vh}
+.logo{font-weight:900;font-size:22px;letter-spacing:.5px;line-height:1.1}
+.logo span{display:block;font-size:10px;letter-spacing:2px;color:#bad0e0;margin-top:6px;font-weight:800}
+.hero{max-width:570px;margin:42px 0}
+.eyebrow{font-size:11px;font-weight:900;letter-spacing:1.15px;color:#a9c8dd;margin-bottom:12px}
+h1{font-size:clamp(42px,4vw,56px);letter-spacing:-2.3px;line-height:1.04;margin:0 0 18px;font-weight:850}
+.hero p{max-width:500px;color:#d1dfeb;font-size:14px;line-height:1.8;margin:0}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:29px;max-width:550px}
+.feature{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.065);padding:12px;border-radius:10px;font-size:11px;color:#eef5fa;min-height:40px;display:flex;align-items:center}
+.footer{font-size:10px;color:#a9c0d1}
+.right{padding:46px clamp(38px,4.6vw,70px);display:flex;align-items:center;justify-content:center;min-height:100vh}
+.panel{width:min(100%,420px)}
+.panel .eyebrow{color:var(--blue);margin-bottom:10px}
+h2{color:var(--navy);font-size:25px;line-height:1.2;margin:0 0 7px;letter-spacing:-.5px}
+.intro{color:var(--muted);font-size:12px;line-height:1.55;margin:0 0 22px}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.role{display:block;border:1px solid var(--line);background:#fff;border-radius:10px;padding:11px 10px;text-align:left;color:var(--navy);min-height:53px;transition:background .15s,border-color .15s,transform .15s}
+.role:hover,.role:focus-visible{background:#f5f9fc;border-color:#aac5d9;transform:translateY(-1px);outline:none}
+.role strong{display:block;font-size:11px;line-height:1.2;font-weight:800}
+.role span{display:block;font-size:9px;line-height:1.4;color:var(--muted);font-weight:500;margin-top:4px}
+.role:last-child{grid-column:1 / 2}
+.register{margin-top:16px;text-align:center;font-size:11px;color:var(--muted)}
+.register a{color:var(--blue);font-weight:800}
+.note{font-size:10px;line-height:1.55;color:#94a4b1;margin-top:18px}
+@media(max-width:900px){.landing{grid-template-columns:1fr}.left{min-height:unset;gap:55px;padding:38px 7vw}.hero{margin:12px 0 0}.right{min-height:560px;padding:52px 7vw}.footer{padding-top:10px}}
+@media(max-width:480px){.features{grid-template-columns:1fr}.roles{grid-template-columns:1fr}.role:last-child{grid-column:auto}.right{padding:42px 24px}.left{padding:32px 24px}h1{font-size:42px}}
+</style>
+</head>
+<body>
+<main class="landing">
+  <section class="left" aria-label="Barangay 180 introduction">
+    <div class="logo">B180<span>BARANGAY 180 · CALOOCAN CITY</span></div>
+    <div class="hero">
+      <div class="eyebrow">ONLINE BARANGAY SERVICES</div>
+      <h1>Public services,<br>made simpler.</h1>
+      <p>A web-based portal for selected Barangay 180 services: resident document requests, payments after approval, incident and complaint reports, amenity reservations, transaction tracking, announcements, and reports.</p>
+      <div class="features">
+        <div class="feature">✓ Centralized resident and service records</div>
+        <div class="feature">✓ Track requests and payments online</div>
+        <div class="feature">✓ Submit community concerns</div>
+        <div class="feature">✓ Manage amenities and reservations</div>
+      </div>
+    </div>
+    <div class="footer">Web-Based Barangay Management System · PBL prototype</div>
+  </section>
+  <section class="right" aria-label="Choose a user role">
+    <div class="panel">
+      <div class="eyebrow">WELCOME TO BARANGAY 180</div>
+      <h2>Sign in to continue</h2>
+      <p class="intro">Choose a demo role to explore the features assigned to each user class.</p>
+      <div class="roles">
+        <a class="role" href="01_Resident.html"><strong>Resident</strong><span>Resident services and transaction tracking</span></a>
+        <a class="role" href="02_Admin.html"><strong>Admin</strong><span>Barangay Captain / system administrator</span></a>
+        <a class="role" href="03_Barangay_Secretary.html"><strong>Barangay Secretary</strong><span>Document processing, payments, releases, and reports</span></a>
+        <a class="role" href="04_Peace_and_Order_Officer.html"><strong>Peace and Order Officer</strong><span>Incident and complaint handling</span></a>
+        <a class="role" href="05_Facilities_Officer.html"><strong>Facilities Officer</strong><span>Amenity and reservation management</span></a>
+      </div>
+      <div class="register">New resident? <a href="01_Resident.html?register=1">Create an account</a></div>
+      <div class="note">Demo mode: role selection opens sample accounts. This HTML prototype uses local browser storage and is not a production authentication system.</div>
+    </div>
+  </section>
+</main>
+</body>
+</html>
